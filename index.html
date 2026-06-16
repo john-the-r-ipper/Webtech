@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Shihab Hossain | Portfolio</title>
+    <style>
+        /* Base Styles - Keeping it clean and professional */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #e0e0e0;
+            background-color: #121212;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Header / Profile Section */
+        header {
+            text-align: center;
+            padding: 60px 0;
+            background: linear-gradient(145deg, #1a1a1a, #0a0a0a);
+            border-bottom: 1px solid #333;
+        }
+
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%; /* Rounded border as requested */
+            border: 4px solid #3498db;
+            object-fit: cover;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-size: 2.5em;
+            color: #fff;
+        }
+
+        .tagline {
+            color: #3498db;
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #222;
+        }
+
+        h2 {
+            color: #3498db;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+            margin-bottom: 25px;
+        }
+
+        /* Projects Grid */
+        .project-card {
+            background: #1e1e1e;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #333;
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #3498db;
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+            color: #fff;
+        }
+
+        /* Skills Chips */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-item {
+            background: #3498db;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #777;
+            font-size: 0.9em;
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(18, 18, 18, 0.95);
+            padding: 15px 0;
+            text-align: center;
+            z-index: 1000;
+            border-bottom: 1px solid #333;
+        }
+
+        nav a {
+            margin: 0 15px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.8em;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <header>
+        <img src="mypic.jpeg" alt="Mohammad Shihab Hossain" class="profile-pic">
+        <h1>Mohammad Shihab Hossain</h1>
+        <p class="tagline">Aspiring Developer & Researcher</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a BSc student in Computer Science and Engineering at <strong>American International University - Bangladesh (AIUB)</strong>. 
+                I am driven by a passion for building technologies that contribute to a better, smarter future. 
+                With fluency in 14 programming languages, I focus on building accessible, pixel-perfect, and performant web experiences.
+            </p>
+            <p>
+                My expertise spans Cybersecurity Engineering, AI/ML Engineering, and full-stack development. 
+                I am constantly exploring new ways to push the boundaries of what's possible in tech.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Core Skills</h2>
+            <ul class="skills-list">
+                <li class="skill-item">Web Development (React, Next.js)</li>
+                <li class="skill-item">Cybersecurity Engineering</li>
+                <li class="skill-item">AI/ML Engineering</li>
+                <li class="skill-item">Python & Discord.py</li>
+                <li class="skill-item">Three.js & 2D Games</li>
+                <li class="skill-item">14+ Programming Languages</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            
+            <div class="project-card">
+                <h3>VirsysAI</h3>
+                <p>A conversational AI developed a year before ChatGPT. Winner of Best IT Project at 10th National Scientist Mania 2022.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>AI & Robotics Landing Page</h3>
+                <p>A modern, responsive landing page built with Next.js and Tailwind CSS focusing on high performance.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>PixelRacer 2D Game</h3>
+                <p>A fast-paced, top-down 2D car dodging game built with Three.js, JavaScript, and HTML5.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Sanda-AI Discord Bot</h3>
+                <p>An AI-powered Discord bot with a unique personality, built using Python and Discord.py.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Let's Connect</h2>
+            <p>I am currently open to work and collaboration opportunities.</p>
+            <p>
+                <strong>Location:</strong> Dhaka, Bangladesh
+            </p>
+        </section>
+
+        <footer>
+            &copy; 2026 Mohammad Shihab Hossain. Built for University Lab Work.
+        </footer>
+    </div>
+
+</body>
+</html>
